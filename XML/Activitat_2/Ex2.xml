@@ -1,0 +1,92 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<DevAppMobile>
+  <Front_end id="Dev1">
+    <Mobile id="fe1">
+      <Persona id="per1">
+        <DNI>00000000X</DNI>
+        <NOM>Nom per1</NOM>
+        <EMAIL>per1@exemple.cat</EMAIL>
+        <TELEFON>600000000</TELEFON>
+      </Persona>
+    </Mobile>
+    <Web id="fe2">
+      <Persona id="per2">
+        <DNI>00000000X</DNI>
+        <NOM>Nom per2</NOM>
+        <EMAIL>per2@exemple.cat</EMAIL>
+        <TELEFON>600000000</TELEFON>
+      </Persona>
+    </Web>
+  </Front_end>
+  <Back_end id="Dev2">
+    <Java id="be1">
+      <Persona id="per3">
+        <DNI>00000000X</DNI>
+        <NOM>Nom per3</NOM>
+        <EMAIL>per3@exemple.cat</EMAIL>
+        <TELEFON>600000000</TELEFON>
+      </Persona>
+    </Java>
+  </Back_end>
+  <Data_base id="DB1">
+    <Oracle id="db1">
+      <Persona id="per4">
+        <DNI>00000000X</DNI>
+        <NOM>Nom per4</NOM>
+        <EMAIL>per4@exemple.cat</EMAIL>
+        <TELEFON>600000000</TELEFON>
+      </Persona>
+    </Oracle>
+    <FireBase id="db2">
+      <Persona id="per5">
+        <DNI>00000000X</DNI>
+        <NOM>Nom per5</NOM>
+        <EMAIL>per5@exemple.cat</EMAIL>
+        <TELEFON>600000000</TELEFON>
+      </Persona>
+    </FireBase>
+  </Data_base>
+  <Maintenance id="Adm1">
+    <PC_team id="m1">
+      <IA id="ia1">
+        <PID>1001</PID>
+        <NOM>Assistent ia1</NOM>
+        <TEMPS_EXECUCIO>120</TEMPS_EXECUCIO>
+      </IA>
+      <Persona id="per6" lang="en">
+        <DNI>00000000X</DNI>
+        <NOM>Nom per6</NOM>
+        <EMAIL>per6@exemple.cat</EMAIL>
+        <TELEFON>600000000</TELEFON>
+      </Persona>
+    </PC_team>
+  </Maintenance>
+  <Administration id="Office1">
+    <Legal_team id="a1">
+      <Persona id="per7">
+        <DNI>00000000X</DNI>
+        <NOM>Nom per7</NOM>
+        <EMAIL>per7@exemple.cat</EMAIL>
+        <TELEFON>600000000</TELEFON>
+      </Persona>
+    </Legal_team>
+  </Administration>
+  <Commerce id="Office2">
+    <Internal id="c1">
+      <Persona id="per8" lang="en">
+        <DNI>00000000X</DNI>
+        <NOM>Nom per8</NOM>
+        <EMAIL>per8@exemple.cat</EMAIL>
+        <TELEFON>600000000</TELEFON>
+      </Persona>
+    </Internal>
+    <External id="c2">
+      <Persona id="per9">
+        <DNI>00000000X</DNI>
+        <NOM>Nom per9</NOM>
+        <EMAIL>per9@exemple.cat</EMAIL>
+        <TELEFON>600000000</TELEFON>
+      </Persona>
+    </External>
+  </Commerce>
+</DevAppMobile>
