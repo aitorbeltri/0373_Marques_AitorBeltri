@@ -1,5 +1,5 @@
 <?xml version="1.0" encoding="UTF-8"?>
-<pelis>
+<cataleg>
   <peli>
     <titol>Amb faldes i a lo loco</titol>
     <director>Billy Wilder</director>
@@ -7,6 +7,6 @@
   <peli>
     <director>Leo McCarey</director>
     <titol>Sopa de goig</titol>
+    <autor>barto</autor>
   </peli>
-  <autor>barto</autor>
-</pelis>
+</cataleg>
